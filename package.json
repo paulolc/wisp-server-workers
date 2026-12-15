@@ -3,7 +3,7 @@
 	"version": "0.0.0",
 	"private": true,
 	"scripts": {
-		"deploy": "wrangler deploy",
+  		"deploy": "export PATH=\"$HOME/.cargo/bin:$PATH\"; command -v cargo >/dev/null 2>&1 || (curl --proto '=https' --tlsv1.2 -sSf https://rustup.rs | sh -s -- -y); wrangler deploy",
 		"dev": "wrangler dev --env dev"
 	},
 	"devDependencies": {
